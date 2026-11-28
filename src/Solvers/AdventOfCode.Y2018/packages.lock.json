@@ -19,9 +19,9 @@
       },
       "FileParser": {
         "type": "Direct",
-        "requested": "[4.0.0, 4.0.0]",
-        "resolved": "4.0.0",
-        "contentHash": "ayFIQhQ0dH8RoJ2nrNzk9n7dLoNqtGCuwQJZoRaV1vHVCmw9E3Mk8XILeT3j5nWootQtFwxFRgjIRypbcl2m8g=="
+        "requested": "[5.0.0, 5.0.0]",
+        "resolved": "5.0.0",
+        "contentHash": "Gk3LmdPVRAYg0Iad6Vl18jBcZxcv5eB1MGop5DSu94vQgZqzMiG7dbhluD8bq7qFC4L4Eww9BVehFZIH8HtqJg=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
