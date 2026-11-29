@@ -3,7 +3,7 @@
 {
   "name": "Advent of Code - .NET (C#)",
   // Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-  "image": "mcr.microsoft.com/devcontainers/base:2.0.5-ubuntu-24.04",
+  "image": "mcr.microsoft.com/devcontainers/base:3.0.14-ubuntu26.04",
 
   // Features to add to the dev container. More info: https://containers.dev/features.
   "features": {
