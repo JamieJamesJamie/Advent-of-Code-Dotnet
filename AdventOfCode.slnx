@@ -37,6 +37,7 @@
     <Project Path="src/Solvers/AdventOfCode.Y2022/AdventOfCode.Y2022.csproj" />
     <Project Path="src/Solvers/AdventOfCode.Y2023/AdventOfCode.Y2023.csproj" />
     <Project Path="src/Solvers/AdventOfCode.Y2024/AdventOfCode.Y2024.csproj" />
+    <Project Path="src/Solvers/AdventOfCode.Y2026/AdventOfCode.Y2026.csproj" />
   </Folder>
   <Folder Name="/test/">
     <File Path="test/Directory.Build.props" />
@@ -52,5 +53,6 @@
     <Project Path="test/Solvers/AdventOfCode.Y2022.Test/AdventOfCode.Y2022.Test.csproj" />
     <Project Path="test/Solvers/AdventOfCode.Y2023.Test/AdventOfCode.Y2023.Test.csproj" />
     <Project Path="test/Solvers/AdventOfCode.Y2024.Test/AdventOfCode.Y2024.Test.csproj" />
+    <Project Path="test/Solvers/AdventOfCode.Y2026.Test/AdventOfCode.Y2026.Test.csproj" />
   </Folder>
 </Solution>

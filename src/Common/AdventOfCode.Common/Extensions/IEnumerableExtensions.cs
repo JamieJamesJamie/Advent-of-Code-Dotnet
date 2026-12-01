@@ -24,6 +24,28 @@ public static class IEnumerableExtensions
     }
 
     /// <summary>
+    /// Multiplies each of the elements in the <paramref name="sequence"/>,
+    /// using the provided <paramref name="selector"/> function.
+    /// </summary>
+    /// <typeparam name="T">The type of the elements in the <paramref name="sequence"/>.</typeparam>
+    /// <param name="sequence">The sequence.</param>
+    /// <param name="selector">The selector function.</param>
+    /// <returns>
+    /// The product of the selected elements in the <paramref name="sequence"/>,
+    /// using the provided <paramref name="selector"/> function.
+    /// </returns>
+    public static int Product<T>(this IEnumerable<T> sequence, Func<T, int> selector) =>
+        sequence.Aggregate(1, (product, next) => product * selector(next));
+
+    /// <summary>
+    /// Multiplies each of the elements in the <paramref name="sequence"/> together.
+    /// </summary>
+    /// <param name="sequence">The sequence.</param>
+    /// <returns>The product of the elements in the <paramref name="sequence"/>.</returns>
+    public static int Product(this IEnumerable<int> sequence) =>
+        sequence.Product(element => element);
+
+    /// <summary>
     /// Enumerates through <paramref name="sequence"/> and produces a sequence of every
     /// "<paramref name="step"/>"th element.
     /// </summary>
