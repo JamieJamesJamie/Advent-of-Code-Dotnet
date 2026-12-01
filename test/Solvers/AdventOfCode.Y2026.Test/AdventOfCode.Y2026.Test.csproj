@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\Common\AdventOfCode.Common.Test\AdventOfCode.Common.Test.csproj" />
+    <ProjectReference Include="..\..\..\src\Solvers\AdventOfCode.Y2026\AdventOfCode.Y2026.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Inputs\**\*.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

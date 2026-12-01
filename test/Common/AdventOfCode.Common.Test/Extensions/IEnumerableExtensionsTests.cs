@@ -4,6 +4,7 @@
 
 namespace AdventOfCode.Common.Test.Extensions;
 
+using System.Globalization;
 using AdventOfCode.Common.Extensions;
 
 /// <summary>
@@ -169,6 +170,37 @@ public class IEnumerableExtensionsTests
 
         cycle.Should().ThrowExactly<ArgumentNullException>();
     }
+
+    /// <summary>
+    /// Tests whether <see cref="IEnumerableExtensions.Product{T}"/> returns
+    /// expected outputs given valid inputs.
+    /// </summary>
+    /// <param name="sequence">Input.</param>
+    /// <param name="expected">Expected output.</param>
+    [Test]
+    [Arguments(new[] { "2", "3", "4" }, 24)]
+    [Arguments(new[] { "5", "6" }, 30)]
+    [Arguments(new[] { "7" }, 7)]
+    [Arguments(new string[] { }, 1)]
+    public void Product_GenericSequence_ReturnsExpected(string[] sequence, int expected) =>
+        sequence
+            .Product(element => int.Parse(element, CultureInfo.InvariantCulture))
+            .Should()
+            .Be(expected);
+
+    /// <summary>
+    /// Tests whether <see cref="IEnumerableExtensions.Product"/> returns
+    /// expected outputs given valid inputs.
+    /// </summary>
+    /// <param name="sequence">Input.</param>
+    /// <param name="expected">Expected output.</param>
+    [Test]
+    [Arguments(new[] { 2, 3, 4 }, 24)]
+    [Arguments(new[] { 5, 6 }, 30)]
+    [Arguments(new[] { 7 }, 7)]
+    [Arguments(new int[] { }, 1)]
+    public void Product_IntegerSequence_ReturnsExpected(int[] sequence, int expected) =>
+        sequence.Product().Should().Be(expected);
 
     /// <summary>
     /// Tests whether <see cref="IEnumerableExtensions.SliceStep{T}"/> returns
