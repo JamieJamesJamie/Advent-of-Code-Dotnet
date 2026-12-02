@@ -2,7 +2,7 @@
 // Copyright (c) JamieJamesJamie. All rights reserved.
 // </copyright>
 
-namespace AdventOfCode.Common.Test.TestHelpers;
+namespace AdventOfCode.Common.Test.Helpers.TestHelpers;
 
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;

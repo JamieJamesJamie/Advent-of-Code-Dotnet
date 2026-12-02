@@ -137,6 +137,13 @@
           "AoCHelper": "[5.0.0, 5.0.0]"
         }
       },
+      "adventofcode.common.test.helpers": {
+        "type": "Project",
+        "dependencies": {
+          "FluentAssertions": "[8.11.0, 8.11.0]",
+          "TUnit": "[1.90.1, 1.90.1]"
+        }
+      },
       "AoCHelper": {
         "type": "CentralTransitive",
         "requested": "[5.0.0, 5.0.0]",

@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
-    <ProjectReference Include="..\..\Common\AdventOfCode.Common.Test\AdventOfCode.Common.Test.csproj" />
+    <ProjectReference Include="..\..\Common\AdventOfCode.Common.Test.Helpers\AdventOfCode.Common.Test.Helpers.csproj" />
     <ProjectReference Include="..\..\..\src\Solvers\AdventOfCode.Y2024\AdventOfCode.Y2024.csproj" />
   </ItemGroup>
   <ItemGroup>

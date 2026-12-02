@@ -141,6 +141,14 @@
         "type": "Project",
         "dependencies": {
           "AdventOfCode.Common": "[1.0.0, )",
+          "AdventOfCode.Common.Test.Helpers": "[1.0.0, )",
+          "FluentAssertions": "[8.11.0, 8.11.0]",
+          "TUnit": "[1.90.1, 1.90.1]"
+        }
+      },
+      "adventofcode.common.test.helpers": {
+        "type": "Project",
+        "dependencies": {
           "FluentAssertions": "[8.11.0, 8.11.0]",
           "TUnit": "[1.90.1, 1.90.1]"
         }
