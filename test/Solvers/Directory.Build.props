@@ -1,6 +1,6 @@
 <Project>
   <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props','$(MSBuildThisFileDirectory)../'))" />
   <ItemGroup Label="Solver Test Project Global Usings">
-    <Using Include="AdventOfCode.Common.Test.TestHelpers" />
+    <Using Include="AdventOfCode.Common.Test.Helpers.TestHelpers" />
   </ItemGroup>
 </Project>
