@@ -6,7 +6,10 @@
     <IsTestProject>true</IsTestProject>
     <NoWarn>$(NoWarn);CA2007;CA1707;CA1515</NoWarn>
   </PropertyGroup>
-  <ItemGroup Label="Test Project Package References" Condition="$(MSBuildProjectName.EndsWith('.Test'))">
+  <ItemGroup
+    Label="Test Project Package References"
+    Condition="$(MSBuildProjectName.EndsWith('.Test'))"
+  >
     <PackageReference Include="FluentAssertions" />
     <PackageReference Include="TUnit" />
   </ItemGroup>
