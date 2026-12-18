@@ -6,7 +6,7 @@
     <PackageVersion Include="AoCHelper" Version="[5.0.0]" />
     <PackageVersion Include="CommunityToolkit.HighPerformance" Version="[8.4.2]" />
     <PackageVersion Include="FileParser" Version="[5.0.0]" />
-    <PackageVersion Include="FluentAssertions" Version="[8.11.0]" />
+    <PackageVersion Include="FluentAssertions" Version="[8.12.0]" />
     <PackageVersion Include="StyleCop.Analyzers" Version="[1.3.180]" />
     <PackageVersion Include="TUnit" Version="[1.94.0]" />
   </ItemGroup>
